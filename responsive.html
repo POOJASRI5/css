@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Responsive Demo</title>
+
+<style>
+html {
+  font-size: 16px;
+}
+.box {
+  width: 80%;
+  background-color: hsla(180, 10%, 73%, 0.6);
+  border: 2px solid black;
+
+  min-height: 100px;
+  max-height: 300px;
+
+  padding: 10px;
+}
+
+.parent {
+  font-size: 20px;
+  border: 2px solid black;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.em-text {
+  font-size: 2em;
+  color: blue;
+}
+
+.rem-text {
+  font-size: 2rem;
+  color: green;
+}
+
+@media (min-width: 768px) {
+  body {
+    background-color: lightblue;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    background-color: rgb(176, 246, 176);
+  }
+}
+</style>
+
+</head>
+<body>
+
+<h2> em vs rem</h2>
+<div class="parent">
+  Parent font-size: 20px
+  <p class="em-text">This text uses 2em - Parent</p>
+  <p class="rem-text">This text uses 2rem - Root</p>
+</div>
+
+<h2> min-height & max-height</h2>
+<div class="box">
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+  <br><br>
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+  Add more content to exceed max-height.
+  <br><br>
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+</div>
+
+
+<h2> Background color change on min-width</h2>
+
+</body>
+</html>

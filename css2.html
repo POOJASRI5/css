@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Document</title>
+
+<style>
+p.para1 {
+  color: blue;
+}
+
+p#para1 {
+  color: green;
+}
+
+#para1 p {
+  color: red;
+}
+
+div span {
+  background-color: rgb(235, 235, 51);
+}
+
+div > span {
+  background-color: lightcoral;
+}
+
+.imp1 {
+  color: blue !important;
+}
+
+.imp1 {
+  color: red;
+}
+
+.befaft::before {
+  content: "Dr. ";
+  color: green;
+  font-size: 20px;
+}
+
+.befaft::after {
+  content: " S S";
+  color: blue;
+  font-size: 20px;
+}
+
+a:link {
+  color: blue;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:hover {
+  color: red;
+}
+
+a:active {
+  color: green;
+}
+</style>
+
+</head>
+<body>
+
+<h2>p.para1 vs p#para1 vs #para1 p</h2>
+<p class="para1">This is p.para1</p>
+<p id="para1">This is p#para1</p>
+<div id="para1">
+  <p>This is #para1 p</p>
+</div>
+
+<h2>div span vs div &gt; span</h2>
+<div>
+  <span>Direct child span</span>
+  <p>
+    This is the <span>Nested span</span> paragraph.
+  </p>
+</div>
+
+<h2>!important</h2>
+<p class="imp1">This text is blue</p>
+
+<h2>Pseudo Elements</h2>
+<p class="befaft">Chandra Lekha</p>
+
+<h2>a Pseudo Classes</h2>
+<a href="https://example.com" target="_blank">Click this link</a>
+
+</body>
+</html>

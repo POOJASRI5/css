@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Box</title>
+
+  <style>
+
+    .box {
+      width: 80vw;       
+      max-width: 600px;  
+      height: 150px;
+      background-color: steelblue;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 2rem;
+      border-radius: 10%;
+    }
+
+    @media (max-width: 768px) {
+      .box {
+        background-color: tomato;
+      }
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="box">
+    Box
+  </div>
+
+</body>
+</html>
